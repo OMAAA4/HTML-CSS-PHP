@@ -1,0 +1,23 @@
+body{
+    background: #d3d3d3;
+    font-size: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #444;
+}
+
+.menuLateral ul{
+    background: #e8e8e8;
+    padding: 0;
+    width: 25%;
+}
+
+.menuLateral li a{
+    display: block;
+    padding: 1.25em;
+    border-bottom: 1px solid #d2d2d2;
+}
+
+.menuLateral a:hover{
+    color: black;
+}

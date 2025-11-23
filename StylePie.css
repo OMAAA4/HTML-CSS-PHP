@@ -1,0 +1,14 @@
+.f_izquierdo {
+    float: left;
+}
+
+.f_derecho {
+    float: right;
+}
+
+body{
+    font-size: 13px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #fff;
+    background-color: #000;
+}

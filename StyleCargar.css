@@ -1,0 +1,18 @@
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 12px;
+}
+
+#formulario{
+    border: solid 2px #b7ddf2;
+    background: #b7ddf2;
+    margin: 0 auto;
+    width: 400px;
+    padding: 10px;
+}
+
+h1{
+    text-align: center;
+    color: #333333;
+    font-size: 16px;
+}

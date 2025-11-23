@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carga de Documentos</title>
+    <link rel="stylesheet" href="StyleCargar.css">
+</head>
+<body>
+    <section id="formulario">
+        <h1>Carga de archivos</h1>
+        <input type="file" id="files" multiple>
+        <article id="archivos">
+            <ul></ul>
+        </article>
+    </section>
+    <script>
+        var insertar_en = document.querySelector("#archivos ul");
+        file_in = document.querySelector("#files")
+        file_in.onchange = function (e){
+            var files = e.target.files;
+            for (var i = 0,f; f = files[i]; i++){
+                var archivo = document.createElement("li");
+                archivo.innerHTML = f.name + " - (<b>" + f.type + "</b>) - " + f.size;
+                insertar_en.appendChild(archivo);
+            }
+        }
+    </script>
+</body>
+</html>

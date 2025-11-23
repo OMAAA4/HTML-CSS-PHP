@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="StyleFormulario.css">
+</head>
+<body>
+    <section id="formulario">
+        <form name="frmRegistro" method="post" action="index.html">
+            <button id="atras" onclick="location.href='index.html'; return false;">&lt; Volver</button>
+            <h1>Formulario de registro de usuario</h1>
+            <label id="label">Complete el formulario con sus datos</label>
+                <p id="linea">&nbsp;</p>
+            <label id="label">Nombres y Apellidos
+                <input name="txtNombres" type="text" id="caja" size="60" 
+                placeholder="Ingrese sus datos" required/>
+            </label>
+            <label id="label">DUI
+                <input name="txtDUI" type="text" id="caja" size="60" 
+                placeholder="DUI CON GUION" disabled/>
+            </label>
+            <label id="label">Telefono
+                <input name="txtTelefono" type="tel" id="caja" size="60" 
+                placeholder="Ingrese su numero telefonico"/>
+            </label>
+            <label id="label">Estudios realizados </label>
+            <label id="label">
+                <input name="chkBachillerato" type="checkbox" checked="checked"/>Bachillerato
+            </label>
+            <label id="label">
+                <input name="chkTecnico" type="checkbox"/>Técnico
+            </label>
+            <label id="label">
+                <input name="chkUniversitario" type="checkbox"/>Universitario
+            </label>
+            <br/>
+            <label id="label">Estado Civil</label>
+            <label id="label">
+                <input type="radio" name="rbtnEstado" value="s" checked="checked"/>Soltero/a
+            </label>
+            <label id="label">
+                <input type="radio" name="rbtnEstado" value="c"/>Casado/a
+            </label>
+            <label id="label">
+                <input type="radio" name="rbtnEstado" value="v"/>Viudo/a
+            </label>
+            <label id="label">
+                <input type="radio" name="rbtnEstado" value="d"/>Divorciado/a
+            </label>
+            <br/>
+            <label id="label">Provincia</label>
+                <input type="text" name="txtProvincia" list="Provincias"/>
+                <datalist id="Provincias">
+                    <option value="San Salvador"/>
+                    <option value="La Libertad"/>
+                    <option value="Santa Ana"/>
+                    <option value="San Miguel"/>
+                    <option value="Usulutan"/>
+                    <option value="Chalatenango"/>
+                    <option value="La Union"/>
+                </datalist>
+            <label id="label">Correo Electronico
+                <input type="email" name="txtEmail" id="caja" placeholder="Correo" size="60">
+            </label>
+            <label id="label">Clave Personal
+                <input type="password" name="txtClave" id="caja" 
+                placeholder="maximo 6 caracteres" size="60">
+            </label>
+            <label id="label">Color de preferencia
+                <input type="color" name="txtColor"/>
+            </label>
+            <label id="label">Fecha de nacimiento
+                <input type="date" name="txtFecha"/>
+            </label>
+            <input id="boton" type="submit" value="Registrar">
+            <input id="boton" type="reset" value="Limpiar">
+        </form>
+    </section>
+</body>
+</html>

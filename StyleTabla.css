@@ -1,0 +1,13 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 12px;
+}
+
+#CENTRADO{
+    text-align: center;
+    color: #000;
+}
+
+#COLORFILA{
+    background-color: #999;
+}
